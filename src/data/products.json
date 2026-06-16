@@ -1,0 +1,207 @@
+[
+  {
+    "id": "1",
+    "slug": "mint-floral-cardigan",
+    "code": "KG-001",
+    "name": "คาร์ดิแกนลายดอกโทนมิ้นต์",
+    "category": "เสื้อคลุม",
+    "price": 390,
+    "size": "M",
+    "status": "พร้อมส่ง",
+    "bust": "38 นิ้ว",
+    "length": "22 นิ้ว",
+    "shoulder": "15 นิ้ว",
+    "condition": "สภาพดี ผ้านุ่ม ใส่สบาย",
+    "flaws": "มีขุยเล็กน้อยบริเวณแขนซ้าย",
+    "description": "คาร์ดิแกนสีมิ้นต์ลายดอกเล็ก ฟีลหวานแต่ใส่ง่าย เหมาะกับเดรสหรือเสื้อสายเดี่ยว",
+    "images": [
+      "https://images.unsplash.com/photo-1543087903-1ac2ec7aa8c5?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&q=80"
+    ],
+    "createdAt": "2026-06-15"
+  },
+  {
+    "id": "2",
+    "slug": "cream-linen-blouse",
+    "code": "KG-002",
+    "name": "เสื้อลินินสีครีมแขนตุ๊กตา",
+    "category": "เสื้อ",
+    "price": 320,
+    "size": "S",
+    "status": "พร้อมส่ง",
+    "bust": "34 นิ้ว",
+    "length": "20 นิ้ว",
+    "shoulder": "14 นิ้ว",
+    "condition": "สภาพดีมาก สีสวย",
+    "flaws": "ไม่พบตำหนิชัดเจน",
+    "description": "เสื้อลินินทรงน่ารัก ใส่กับยีนส์หรือกระโปรงได้ง่าย โทนครีมละมุน",
+    "images": [
+      "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80"
+    ],
+    "createdAt": "2026-06-14"
+  },
+  {
+    "id": "3",
+    "slug": "blue-midi-dress",
+    "code": "KG-003",
+    "name": "เดรสมิดี้สีฟ้าอ่อน",
+    "category": "เดรส",
+    "price": 590,
+    "size": "M",
+    "status": "จองแล้ว",
+    "bust": "36 นิ้ว",
+    "length": "42 นิ้ว",
+    "shoulder": "14.5 นิ้ว",
+    "condition": "สภาพดี ซิปใช้งานปกติ",
+    "flaws": "มีรอยจางมากด้านในชายกระโปรง",
+    "description": "เดรสสีฟ้าอ่อนทรงสุภาพ ใส่เที่ยวหรือทำงานก็ได้ ผ้าทิ้งตัวสวย",
+    "images": [
+      "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=80"
+    ],
+    "createdAt": "2026-06-13"
+  },
+  {
+    "id": "4",
+    "slug": "white-pleated-skirt",
+    "code": "KG-004",
+    "name": "กระโปรงพลีทสีขาว",
+    "category": "กระโปรง",
+    "price": 280,
+    "size": "M",
+    "status": "พร้อมส่ง",
+    "length": "28 นิ้ว",
+    "condition": "สภาพดี เอวยางยืด",
+    "flaws": "มีจุดเล็กมากด้านหลัง แจ้งในรูปเพิ่มเติมได้",
+    "description": "กระโปรงพลีทสีขาว ใส่แล้วดูคลีน แมตช์ง่ายกับเสื้อทุกโทน",
+    "images": [
+      "https://images.unsplash.com/photo-1551163943-3f7d704fe86d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=900&q=80"
+    ],
+    "createdAt": "2026-06-12"
+  },
+  {
+    "id": "5",
+    "slug": "sage-knit-top",
+    "code": "KG-005",
+    "name": "เสื้อไหมพรมแขนสั้นสีเสจ",
+    "category": "เสื้อ",
+    "price": 350,
+    "size": "Free size",
+    "status": "ขายแล้ว",
+    "bust": "32-40 นิ้ว",
+    "length": "19 นิ้ว",
+    "condition": "สภาพดี ผ้ายืดตามตัว",
+    "flaws": "ไม่พบตำหนิชัดเจน",
+    "description": "ไหมพรมสีเสจทรงเข้ารูปเล็กน้อย น่ารักแบบมินิมอล",
+    "images": [
+      "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1485462537746-965f33f7f6a7?auto=format&fit=crop&w=900&q=80"
+    ],
+    "createdAt": "2026-06-11"
+  },
+  {
+    "id": "6",
+    "slug": "denim-mini-skirt",
+    "code": "KG-006",
+    "name": "กระโปรงยีนส์สั้นทรงเอ",
+    "category": "กระโปรง",
+    "price": 420,
+    "size": "S",
+    "status": "พร้อมส่ง",
+    "length": "16 นิ้ว",
+    "condition": "สภาพดี ผ้ายีนส์หนาปานกลาง",
+    "flaws": "มีเฟดตามธรรมชาติของผ้ายีนส์",
+    "description": "กระโปรงยีนส์ทรงเอ ใส่ง่าย มีความวินเทจนิด ๆ เหมาะกับลุควันหยุด",
+    "images": [
+      "https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=80"
+    ],
+    "createdAt": "2026-06-10"
+  },
+  {
+    "id": "7",
+    "slug": "puff-sleeve-blouse",
+    "code": "KG-007",
+    "name": "เสื้อแขนพองสีขาวปักลาย",
+    "category": "เสื้อ",
+    "price": 360,
+    "size": "L",
+    "status": "จองแล้ว",
+    "bust": "40 นิ้ว",
+    "length": "23 นิ้ว",
+    "shoulder": "16 นิ้ว",
+    "condition": "สภาพดี ลายปักแน่น",
+    "flaws": "มีคราบจางมากใกล้ชายเสื้อ",
+    "description": "เสื้อขาวแขนพอง ลายปักน่ารัก ใส่แล้วดูละมุนและโปร่งเบา",
+    "images": [
+      "https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1495385794356-15371f348c31?auto=format&fit=crop&w=900&q=80"
+    ],
+    "createdAt": "2026-06-09"
+  },
+  {
+    "id": "8",
+    "slug": "sky-blue-shirt",
+    "code": "KG-008",
+    "name": "เชิ้ตสีฟ้าอ่อนโอเวอร์ไซซ์",
+    "category": "เสื้อ",
+    "price": 310,
+    "size": "Free size",
+    "status": "พร้อมส่ง",
+    "bust": "44 นิ้ว",
+    "length": "27 นิ้ว",
+    "shoulder": "18 นิ้ว",
+    "condition": "สภาพดี ใส่คลุมได้",
+    "flaws": "ไม่พบตำหนิชัดเจน",
+    "description": "เชิ้ตสีฟ้าอ่อนทรงหลวม ใส่เดี่ยวหรือคลุมทับก็สวย",
+    "images": [
+      "https://images.unsplash.com/photo-1551232864-3f0890e580d9?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?auto=format&fit=crop&w=900&q=80"
+    ],
+    "createdAt": "2026-06-08"
+  },
+  {
+    "id": "9",
+    "slug": "cream-knit-vest",
+    "code": "KG-009",
+    "name": "เสื้อกั๊กไหมพรมสีครีม",
+    "category": "เสื้อคลุม",
+    "price": 330,
+    "size": "M",
+    "status": "พร้อมส่ง",
+    "bust": "38 นิ้ว",
+    "length": "21 นิ้ว",
+    "shoulder": "15 นิ้ว",
+    "condition": "สภาพดี เหมาะกับการเลเยอร์",
+    "flaws": "มีขุยเล็กน้อยตามเนื้อผ้า",
+    "description": "เสื้อกั๊กไหมพรมสีครีม เพิ่มความน่ารักให้เสื้อเชิ้ตหรือเดรสเรียบ ๆ",
+    "images": [
+      "https://images.unsplash.com/photo-1516762689617-e1cffcef479d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=900&q=80"
+    ],
+    "createdAt": "2026-06-07"
+  },
+  {
+    "id": "10",
+    "slug": "green-floral-dress",
+    "code": "KG-010",
+    "name": "เดรสลายดอกพื้นเขียวอ่อน",
+    "category": "เดรส",
+    "price": 620,
+    "size": "L",
+    "status": "ขายแล้ว",
+    "bust": "40 นิ้ว",
+    "length": "43 นิ้ว",
+    "shoulder": "16 นิ้ว",
+    "condition": "สภาพดี มีซับใน",
+    "flaws": "ไม่พบตำหนิชัดเจน",
+    "description": "เดรสลายดอกพื้นเขียวอ่อน ฟีลสดใส ใส่ออกงานกลางวันได้",
+    "images": [
+      "https://images.unsplash.com/photo-1545291730-faff8ca1d4b0?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1492707892479-7bc8d5a4ee93?auto=format&fit=crop&w=900&q=80"
+    ],
+    "createdAt": "2026-06-06"
+  }
+]

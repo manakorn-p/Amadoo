@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { shopConfig } from "@/config/shopConfig";
 
 const navItems = [
   { href: "/", label: "หน้าแรก" },
@@ -10,8 +11,8 @@ export function Header() {
   return (
     <header className="sticky top-0 z-20 border-b border-mint-100 bg-white/90 backdrop-blur">
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
-        <Link href="/" className="text-lg font-bold text-ink">
-          Kiki Closet
+        <Link href="/" className="text-lg font-bold tracking-wide text-ink">
+          {shopConfig.shopName}
         </Link>
         <div className="flex items-center gap-1 rounded-full bg-cream p-1 text-sm">
           {navItems.map((item) => (

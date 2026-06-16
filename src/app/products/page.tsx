@@ -1,8 +1,9 @@
 import { ProductFilter } from "@/components/ProductFilter";
+import { shopConfig } from "@/config/shopConfig";
 import { getProductFacets, getProducts } from "@/lib/products";
 
 export const metadata = {
-  title: "สินค้าทั้งหมด | Kiki Closet"
+  title: `สินค้าทั้งหมด | ${shopConfig.shopName}`
 };
 
 export default function ProductsPage() {

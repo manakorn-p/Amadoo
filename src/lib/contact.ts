@@ -1,19 +1,35 @@
 import type { Product } from "@/types/product";
+import { formatPrice } from "./format";
+import { getStatusLabel, shopConfig } from "@/config/shopConfig";
 
-const lineUrl = process.env.NEXT_PUBLIC_LINE_URL ?? "https://line.me/R/ti/p/@kikisecondhand";
-const instagramUrl = process.env.NEXT_PUBLIC_INSTAGRAM_URL ?? "https://www.instagram.com/kikisecondhand";
+type OrderProduct = Pick<Product, "code" | "name" | "price" | "size" | "slug" | "status">;
 
-export function getOrderMessage(product: Pick<Product, "code" | "name" | "price">) {
-  return `สวัสดีค่ะ สนใจสินค้า ${product.code} - ${product.name} ราคา ${product.price} บาท ยังว่างอยู่ไหมคะ`;
+export function getProductUrl(product: Pick<Product, "slug">) {
+  const path = `/products/${product.slug}`;
+  return shopConfig.siteUrl ? `${shopConfig.siteUrl}${path}` : path;
 }
 
-export function getLineOrderUrl(product: Pick<Product, "code" | "name" | "price">) {
+export function getOrderMessage(product: OrderProduct) {
+  const productUrl = getProductUrl(product);
+
+  return [
+    shopConfig.defaultOrderIntro,
+    `รหัสสินค้า: ${product.code}`,
+    `ชื่อสินค้า: ${product.name}`,
+    `ราคา: ${formatPrice(product.price)}`,
+    `ไซซ์: ${product.size}`,
+    `สถานะ: ${getStatusLabel(product.status)}`,
+    `ลิงก์สินค้า: ${productUrl}`
+  ].join("\n");
+}
+
+export function getLineOrderUrl(product: OrderProduct) {
   const message = encodeURIComponent(getOrderMessage(product));
 
   // TODO: Phase 2 - replace with official LINE OA rich menu/deep link after the shop account is finalized.
-  return `${lineUrl}?text=${message}`;
+  return `${shopConfig.lineUrl}?text=${message}`;
 }
 
 export function getInstagramUrl() {
-  return instagramUrl;
+  return shopConfig.instagramUrl;
 }

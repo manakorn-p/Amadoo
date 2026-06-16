@@ -1,4 +1,4 @@
-export type ProductStatus = "พร้อมส่ง" | "จองแล้ว" | "ขายแล้ว";
+export type ProductStatus = "available" | "reserved" | "sold";
 
 export type Product = {
   id: string;
@@ -13,7 +13,7 @@ export type Product = {
   length?: string;
   shoulder?: string;
   condition: string;
-  flaws?: string;
+  flaw?: string;
   description: string;
   images: string[];
   createdAt: string;

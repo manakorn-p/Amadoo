@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { getStatusLabel } from "@/config/shopConfig";
 import type { Product, ProductStatus } from "@/types/product";
 import { ProductGrid } from "./ProductGrid";
 
@@ -37,11 +38,11 @@ export function ProductFilter({ products, categories, sizes, statuses }: Product
 
   return (
     <div className="space-y-6">
-      <div className="grid gap-3 rounded-lg border border-mint-100 bg-white p-4 shadow-soft sm:grid-cols-2 lg:grid-cols-4">
+      <div className="grid gap-3 rounded-lg border border-mint-100 bg-white p-4 sm:grid-cols-2 lg:grid-cols-4">
         <FilterSelect label="หมวด" value={category} onChange={setCategory} options={["all", ...categories]} />
         <FilterSelect label="ไซซ์" value={size} onChange={setSize} options={["all", ...sizes]} />
         <FilterSelect label="ราคา" value={priceRange} onChange={setPriceRange} options={priceRanges.map((range) => range.value)} labels={Object.fromEntries(priceRanges.map((range) => [range.value, range.label]))} />
-        <FilterSelect label="สถานะ" value={status} onChange={setStatus} options={["all", ...statuses]} />
+        <FilterSelect label="สถานะ" value={status} onChange={setStatus} options={["all", ...statuses]} labels={Object.fromEntries(statuses.map((item) => [item, getStatusLabel(item)]))} />
       </div>
       <div className="flex items-center justify-between text-sm text-stone-600">
         <span>พบ {filteredProducts.length} รายการ</span>
@@ -78,7 +79,7 @@ function FilterSelect({ label, value, onChange, options, labels = {} }: FilterSe
       <select
         value={value}
         onChange={(event) => onChange(event.target.value)}
-        className="w-full rounded-md border border-mint-100 bg-cream px-3 py-2 text-sm outline-none ring-mint-200 transition focus:ring-2"
+        className="w-full rounded-md border border-mint-100 bg-white px-3 py-2 text-sm outline-none ring-mint-200 transition focus:ring-2"
       >
         {options.map((option) => (
           <option key={option} value={option}>

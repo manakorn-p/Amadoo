@@ -3,10 +3,11 @@ import type { ReactNode } from "react";
 import "./globals.css";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { shopConfig } from "@/config/shopConfig";
 
 export const metadata: Metadata = {
-  title: "Kiki Closet | เสื้อผ้ามือสองคัดสภาพ",
-  description: "เว็บแคตตาล็อกสินค้า MVP สำหรับร้านขายเสื้อมือสองของกี้"
+  title: `${shopConfig.shopName} | เสื้อผ้ามือสองคัดสภาพ`,
+  description: shopConfig.description
 };
 
 export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {

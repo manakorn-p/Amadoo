@@ -1,13 +1,13 @@
 import Image from "next/image";
-import Link from "next/link";
-import { getInstagramUrl, getLineOrderUrl, getOrderMessage } from "@/lib/contact";
+import { getLineOrderUrl, getOrderMessage } from "@/lib/contact";
 import { formatPrice } from "@/lib/format";
 import type { Product } from "@/types/product";
+import { OrderButtons } from "./OrderButtons";
 import { StatusBadge } from "./StatusBadge";
 
 export function ProductDetail({ product }: { product: Product }) {
   const orderMessage = getOrderMessage(product);
-  const canOrder = product.status === "พร้อมส่ง";
+  const canOrder = product.status === "available";
 
   return (
     <div className="grid gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:items-start">
@@ -24,7 +24,7 @@ export function ProductDetail({ product }: { product: Product }) {
         </div>
       </div>
 
-      <section className="rounded-lg border border-mint-100 bg-white p-5 shadow-soft sm:p-7">
+      <section className="rounded-lg border border-mint-100 bg-white p-5 sm:p-7">
         <div className="flex items-start justify-between gap-4">
           <div>
             <p className="text-sm font-semibold text-mint-600">{product.code}</p>
@@ -50,29 +50,12 @@ export function ProductDetail({ product }: { product: Product }) {
           </div>
           <div>
             <h2 className="text-sm font-semibold text-ink">ตำหนิ</h2>
-            <p className="mt-1 text-sm leading-6 text-stone-600">{product.flaws ?? "ไม่พบตำหนิชัดเจน"}</p>
+            <p className="mt-1 text-sm leading-6 text-stone-600">{product.flaw || "ไม่พบตำหนิชัดเจน"}</p>
           </div>
         </div>
 
-        <div className="mt-6 grid gap-3 sm:grid-cols-2">
-          <Link
-            href={canOrder ? getLineOrderUrl(product) : "#"}
-            aria-disabled={!canOrder}
-            className={`rounded-md px-4 py-3 text-center text-sm font-semibold transition ${
-              canOrder ? "bg-mint-600 text-white hover:bg-mint-700" : "pointer-events-none bg-stone-200 text-stone-500"
-            }`}
-          >
-            สั่งซื้อผ่าน LINE
-          </Link>
-          <Link
-            href={getInstagramUrl()}
-            target="_blank"
-            className="rounded-md border border-mint-200 bg-white px-4 py-3 text-center text-sm font-semibold text-mint-600 transition hover:bg-mint-50"
-          >
-            ทัก IG
-          </Link>
-        </div>
-        <p className="mt-4 rounded-md bg-skysoft-50 p-3 text-xs leading-6 text-stone-600">
+        <OrderButtons canOrder={canOrder} lineUrl={getLineOrderUrl(product)} orderMessage={orderMessage} />
+        <p className="mt-4 whitespace-pre-line rounded-md bg-skysoft-50 p-3 text-xs leading-6 text-stone-600">
           ข้อความที่เตรียมไว้: {orderMessage}
         </p>
       </section>

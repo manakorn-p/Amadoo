@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { ProductDetail } from "@/components/ProductDetail";
+import { shopConfig } from "@/config/shopConfig";
 import { getProductBySlug, getProducts } from "@/lib/products";
 
 export function generateStaticParams() {
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }: ProductPageProps) {
   const product = getProductBySlug(slug);
 
   return {
-    title: product ? `${product.name} | Kiki Closet` : "ไม่พบสินค้า | Kiki Closet"
+    title: product ? `${product.name} | ${shopConfig.shopName}` : `ไม่พบสินค้า | ${shopConfig.shopName}`
   };
 }
 

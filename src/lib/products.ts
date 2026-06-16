@@ -1,4 +1,4 @@
-import products from "@/data/products.json";
+import products from "../../data/products.json";
 import type { Product, ProductStatus } from "@/types/product";
 
 const typedProducts = products as Product[];

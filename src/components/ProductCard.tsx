@@ -5,12 +5,12 @@ import type { Product } from "@/types/product";
 import { StatusBadge } from "./StatusBadge";
 
 export function ProductCard({ product }: { product: Product }) {
-  const isUnavailable = product.status !== "พร้อมส่ง";
+  const isUnavailable = product.status !== "available";
 
   return (
     <Link
       href={`/products/${product.slug}`}
-      className="group block overflow-hidden rounded-lg border border-mint-100 bg-white shadow-soft transition hover:-translate-y-1 hover:border-mint-200"
+      className="group block overflow-hidden rounded-lg border border-mint-100 bg-white transition hover:-translate-y-0.5 hover:border-mint-200 hover:shadow-soft"
     >
       <div className="relative aspect-[4/5] overflow-hidden bg-cream">
         <Image
@@ -24,17 +24,17 @@ export function ProductCard({ product }: { product: Product }) {
           <StatusBadge status={product.status} />
         </div>
       </div>
-      <div className="space-y-2 p-4">
-        <div className="flex items-start justify-between gap-3">
+      <div className="space-y-3 p-4">
+        <div className="space-y-1">
           <div>
             <p className="text-xs font-medium text-mint-600">{product.code}</p>
             <h3 className="mt-1 line-clamp-2 text-base font-semibold text-ink">{product.name}</h3>
           </div>
-          <p className="shrink-0 text-sm font-semibold text-ink">{formatPrice(product.price)}</p>
+          <p className="text-sm font-semibold text-ink">{formatPrice(product.price)}</p>
         </div>
-        <div className="flex items-center justify-between text-sm text-stone-600">
+        <div className="flex items-center justify-between gap-3 text-xs text-stone-500">
           <span>{product.category}</span>
-          <span>ไซซ์ {product.size}</span>
+          <span className="shrink-0">ไซซ์ {product.size}</span>
         </div>
       </div>
     </Link>
